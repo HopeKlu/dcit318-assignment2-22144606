@@ -1,0 +1,14 @@
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\bin\Debug\net10.0\InheritanceAndMethodOverriding.exe
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\bin\Debug\net10.0\InheritanceAndMethodOverriding.deps.json
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\bin\Debug\net10.0\InheritanceAndMethodOverriding.runtimeconfig.json
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\bin\Debug\net10.0\InheritanceAndMethodOverriding.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\bin\Debug\net10.0\InheritanceAndMethodOverriding.pdb
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.AssemblyInfoInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.AssemblyInfo.cs
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.csproj.CoreCompileInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\refint\InheritanceAndMethodOverriding.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.pdb
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\InheritanceAndMethodOverriding.genruntimeconfig.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\InheritanceAndMethodOverriding\obj\Debug\net10.0\ref\InheritanceAndMethodOverriding.dll
