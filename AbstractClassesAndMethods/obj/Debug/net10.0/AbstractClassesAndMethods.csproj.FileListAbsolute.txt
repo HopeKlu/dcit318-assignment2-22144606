@@ -1,0 +1,15 @@
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\bin\Debug\net10.0\AbstractClassesAndMethods.exe
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\bin\Debug\net10.0\AbstractClassesAndMethods.deps.json
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\bin\Debug\net10.0\AbstractClassesAndMethods.runtimeconfig.json
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\bin\Debug\net10.0\AbstractClassesAndMethods.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\bin\Debug\net10.0\AbstractClassesAndMethods.pdb
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.AssemblyInfoInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.AssemblyInfo.cs
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.csproj.CoreCompileInputs.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.sourcelink.json
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\refint\AbstractClassesAndMethods.dll
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.pdb
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\AbstractClassesAndMethods.genruntimeconfig.cache
+C:\Users\cadma\Documents\dcit318-assignment2-22144606\AbstractClassesAndMethods\obj\Debug\net10.0\ref\AbstractClassesAndMethods.dll
